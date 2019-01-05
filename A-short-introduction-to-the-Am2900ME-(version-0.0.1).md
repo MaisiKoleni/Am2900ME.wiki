@@ -8,8 +8,8 @@ Simply double click it or enter
 into the command line at the jar's location.
 
 If nothing happens or you get an error message telling you that an Application class was not found,
-you need to install JavaFX (the GUI framework) first: <https://openjfx.io>
-JavaFX was a long time part of the Java installation, but since Java 11 it has become a separate project.
+you need to install JavaFX (the GUI framework) first: <https://openjfx.io>.
+JavaFX was a long time part of the Java RE installation, but since Java 11 it has become a separate project.
 
 If you are still having problems but have Java and JavaFX installed, you can create an [Issue](https://github.com/MaisiKoleni/Am2900ME/issues)
 and give me detailed information on your system and I will try to fix it.
@@ -51,3 +51,6 @@ Entering non (32 bit) integers results in no change, nothing will happen.
 
 When the machine writes to the RAM, *the changes get not immediately displayed.*
 If you want to see what changes were made, click the "Update page values"-button.
+
+It is always a good idea to save often, especially since the project is in an early stage and *the machine cannot be reset at the moment*.
+Use the "Save to File" and "Load to File" buttons to save the RAM's content to a CSV-like file and load it again.
