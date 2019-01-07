@@ -23,7 +23,7 @@ and give me detailed information on your system and I will try to fix it.
 ### The Am2900ME Machine RAM window
 ![Am2900ME Machine RAM after startup](https://user-images.githubusercontent.com/11130248/50726101-95136e80-1108-11e9-8ed2-3f7f2a6cd9a3.png)
 This window allows you to modify and monitor the main machine RAM (Random Access Memory).
-The RAM is divided into 16 pages, each holding 4096 16 bit words. Each word is addressable by a 16 bit address.
+*This emulator's* RAM is divided into 16 pages, each holding 4096 16 bit words. Each word is addressable by a 16 bit address.
 To save memory, the Am2900ME allocates a page only if it is used. This use can be the machine reading or writing data or the emulator's user modifying the data.
 
 To modify data in a currently unused page, click the "Allocate the page to edit it"-button in the middle of the window.
