@@ -57,7 +57,12 @@ Use the "Save to File" and "Load to File" buttons to save the RAM's content to a
 
 ### The Am2900ME Mapping PROM window
 ![AM290ME Mapping PROM after Startup](https://user-images.githubusercontent.com/11130248/50778378-18b29400-129e-11e9-9285-d04fc48218f1.png)
-The Mapping PROM (Programmable Read-Only Memory) of the Am2900 Machine maps the intruction register's OP-Code to the start address of the corresponding microprogram. The window allows you to program this Mapping PROM, which is done by changeing the Mapping address of the specific OP-code.
-The Mapping address the a 12 bit integer that indetifies each microinstruction, see the Address-column in the microinstructions' window. The OP-code is a 8 bit integer which corresponds to the most significant byte in the instruction register. Modifying the mapping address works just like modifying a RAM-Cell, except it is a 12 bit value.
-In addition to that, the table provides a third column with the purpose of making your life easier by allowing comments on the microprogram / ISA instruction that resides at each address, for exampe "IFETCH" or "ADD RA, RB".
+
+The Mapping PROM (Programmable Read-Only Memory) of the Am2900 Machine maps the intruction register's Op-Code to the start address of the corresponding microprogram. The window allows you to program this Mapping PROM, which is done by changeing the Mapping address of the specific Op-code.
+The Mapping address the a 12 bit integer that indetifies each microinstruction, see the Address-column in the microinstructions' window. The Op-code is a 8 bit integer which corresponds to the most significant byte in the instruction register. Modifying the mapping address works just like modifying a RAM-Cell, except it is a 12 bit value.
+In addition to that, the table provides a third column with the purpose of making your life easier by allowing comments on the microprogram / ISA instruction that resides at each address, for example "IFETCH" or "ADD RA, RB".
+
+With those 8 bits of Op-code, you can realize a total of 256 ISA-Instructions.
+By default, the mapping address is always 16 times the Op-code, so 16 microinstructions per makroinstruction per default.
+
 You can also save and load the table's contents in a manner similar to that of the RAM's save and load. Of course, comments get saved, too.
