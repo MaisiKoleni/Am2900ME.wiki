@@ -56,7 +56,7 @@ It is always a good idea to save often, especially since the project is in an ea
 Use the "Save to File" and "Load to File" buttons to save the RAM's content to a CSV-like file and load it again.
 
 ### The Am2900ME Mapping PROM window
-![AM290ME Mapping PROM after Startup](https://user-images.githubusercontent.com/11130248/50778378-18b29400-129e-11e9-9285-d04fc48218f1.png)
+![Am2900ME Mapping PROM after Startup](https://user-images.githubusercontent.com/11130248/50778378-18b29400-129e-11e9-9285-d04fc48218f1.png)
 
 The Mapping PROM (Programmable Read-Only Memory) of the Am2900 Machine maps the intruction register's Op-Code to the start address of the corresponding microprogram. The window allows you to program this Mapping PROM, which is done by changing the Mapping address of the specific Op-code.
 
@@ -68,3 +68,7 @@ With those 8 bits of Op-code, you can realize a total of 256 ISA-Instructions.
 By default, the mapping address is always 16 times the Op-code, so 16 microinstructions per makroinstruction per default.
 
 You can also save and load the table's contents in a manner similar to that of the RAM's save and load. Of course, comments get saved, too.
+
+### The Am2900ME Microinstructions window
+![Am2900 ME Microinstructions with IFETCH](https://user-images.githubusercontent.com/11130248/50845932-51ba3980-136e-11e9-9b88-cd95a2a9a507.png)
+The microinstruction window is the main programming window for the Am2900 machine.
