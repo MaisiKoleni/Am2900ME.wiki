@@ -75,7 +75,9 @@ The microinstruction window is the main programming window for the Am2900 machin
 
 #### Most important, the rest follows later:
 
-Should you have questions concerning the microinstructions, take a look into the [additional_material](../../tree/master/additional_material) folder.
+The table layout is exactly the same as the one used by the TUM.
+
+Should you have questions concerning the microinstructions, take a look into the [additional_material](../tree/master/additional_material) folder.
 
 The Am2904 Instructions have the following name format:
 
