@@ -83,5 +83,5 @@ The Am2904 Instructions have the following name format:
 
 The green highlighted microinstruction is the one that is currently loaded in the microinstruction register and is going to get executed as soon as you press "Execute Next". You cannot modify it any more at that point, changes will take effect on the next execution of that particular microinstruction.
 
-The grayed-out microinstructions are equal to the "default" microinstruction, that does nothing apart from countinue.
-As soon as you change a value, the microinstruction is not grayed-out anymore, and the changed field gets highlighted light blue.
+The grayed-out microinstructions are equal to the "default" microinstruction, that does nothing apart from continue.
+As soon as you change a field's value, the microinstruction is not grayed-out anymore, and the changed field gets highlighted light blue.
