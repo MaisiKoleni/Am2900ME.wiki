@@ -72,3 +72,16 @@ You can also save and load the table's contents in a manner similar to that of t
 ### The Am2900ME Microinstructions window
 ![Am2900 ME Microinstructions with IFETCH](https://user-images.githubusercontent.com/11130248/50845932-51ba3980-136e-11e9-9b88-cd95a2a9a507.png)
 The microinstruction window is the main programming window for the Am2900 machine.
+
+#### Most important, the rest follows later:
+
+Should you have questions concerning the microinstructions, take a look into the [additional_material](../../tree/master/additional_material) folder.
+
+The Am2904 Instructions have the following name format:
+
+    [microSR-operation]_[machineSR-operation]_[conditionCodeSource]_[conditionCode]
+
+The green highlighted microinstruction is the one that is currently loaded in the microinstruction register and is going to get executed as soon as you press "Execute Next". You cannot modify it any more at that point, changes will take effect on the next execution of that particular microinstruction.
+
+The grayed-out microinstructions are equal to the "default" microinstruction, that does nothing apart from countinue.
+As soon as you change a value, the microinstruction is not grayed-out anymore, and the changed field gets highlighted light blue.
