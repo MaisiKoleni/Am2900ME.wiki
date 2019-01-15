@@ -49,10 +49,11 @@ recognizable from the length of the hexadecimal representation. Entering integer
 Therefore, it is possible to enter negative integers, the leading 1's get cut.
 Entering non (32 bit) integers results in no change, nothing will happen.
 
-When the machine writes to the RAM, *the changes get not immediately displayed.*
-If you want to see what changes were made, click the "Update page values"-button.
+When the machine writes to the RAM, the changes now get immediately displayed, if the auto-update button is selected.
+If you want to see what changes were made when auto-update is off, click the "Update page values"-button.
+The "Registers and Status" window behaves exactly the same way.
 
-It is always a good idea to save often, especially since the project is in an early stage and *the machine cannot be reset at the moment*.
+It is always a good idea to save often, especially since a reset does not restore the RAM's state.
 Use the "Save to File" and "Load to File" buttons to save the RAM's content to a CSV-like file and load it again.
 
 ### The Am2900ME Mapping PROM window
