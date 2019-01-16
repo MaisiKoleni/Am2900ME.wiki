@@ -3,7 +3,7 @@ First off, you need to have a Java Runtime Environment installed (preferably Jav
 The .jar you can find in the v0.0.1 release is a runnable jar.
 Simply double click it or enter
 
-    java -jar Am2900ME-0.0.1.jar
+    java -jar Am2900ME-0.1.0.jar
 
 into the command line at the jar's location.
 
@@ -15,10 +15,11 @@ If you are still having problems but have Java and JavaFX installed, you can cre
 and give me detailed information on your system and I will try to fix it.
 
 ## The application starts...
-...and three windows open up:
+...and four windows open up:
 1. The Am2900ME - Machine RAM window
 2. The Am2900ME - Mapping PROM window
 3. The Am2900ME - Microinstructions window
+4. The Am2900ME - Registers and Status window
 
 ### The Am2900ME Machine RAM window
 ![Am2900ME Machine RAM after startup](https://user-images.githubusercontent.com/11130248/50726101-95136e80-1108-11e9-8ed2-3f7f2a6cd9a3.png)
@@ -88,3 +89,5 @@ The green highlighted microinstruction is the one that is currently loaded in th
 
 The grayed-out microinstructions are equal to the "default" microinstruction, that does nothing apart from continue.
 As soon as you change a field's value, the microinstruction is not grayed-out anymore, and the changed field gets highlighted light blue.
+
+The reset button resets all registers, the microprogram memory, RAM and MPROM will *not* change.
