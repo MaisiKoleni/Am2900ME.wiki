@@ -1,6 +1,6 @@
 ## Starting the Application
 First off, you need to have a Java Runtime Environment installed (preferably Java 10 or 11)
-The .jar you can find in the v0.0.1 release is a runnable jar.
+The .jar you can find in the v0.1.0 release is a runnable jar.
 Simply double click it or enter
 
     java -jar Am2900ME-0.1.0.jar
@@ -90,4 +90,4 @@ The green highlighted microinstruction is the one that is currently loaded in th
 The grayed-out microinstructions are equal to the "default" microinstruction, that does nothing apart from continue.
 As soon as you change a field's value, the microinstruction is not grayed-out anymore, and the changed field gets highlighted light blue.
 
-The reset button resets all registers, the microprogram memory, RAM and MPROM will *not* change.
+The reset button resets all registers; the microprogram memory, RAM and MPROM will *not* change.
