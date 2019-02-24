@@ -1,4 +1,6 @@
 ## Starting the Application
+**If you use a platform specific standalone version, you only need to unzip it somewhere and execute the application in the `./bin/` folder (or the .exe in case of the Windows-Version).**
+
 First off, you need to have a Java Runtime Environment installed (preferably Java 10 or 11)
 The .jar you can find in the v0.1.0 release is a runnable jar.
 Simply double click it or enter
